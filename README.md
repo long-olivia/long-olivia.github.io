@@ -1,4 +1,4 @@
-tiny corner of the Internet
+tiny corner of the Internet (updated 2026)
 
 Thank you to https://slicker.me/javascript/particles.htm for the particle constellation animation.
 
